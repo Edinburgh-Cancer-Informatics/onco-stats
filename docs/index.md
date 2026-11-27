@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-[**Pre-Course**](#pre-course-materials) | [**Day 1**](#day-1) | [**Day 2**](#day-2) | [**Day 3**](#day-3) | [**Day 4**](#day-4) | [**Resources**](#additional-resources) | [**Course Q&A Forum**](https://github.com/Edinburgh-Cancer-Informatics/onco-stats/discussions)
+[**Pre-Course**](#pre-course-materials) | [**Day 1**](#day-1) | [**Day 2**](#day-2) | [**Day 3**](#day-3) | [**Day 4**](#day-4) | [**Resources**](#additional-resources) 
 
 =======
 
@@ -172,6 +172,7 @@ You can:
 * Report errors or suggest improvements by creating an 'issue'
 * Access updated versions as they become available
 * Fork the repository for your own use - any improvements welcome via a pull request
+*Speak to your tutors for instructions on how to do this!*
 
 ---
 
