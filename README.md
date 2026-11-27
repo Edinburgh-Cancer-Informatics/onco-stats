@@ -11,7 +11,7 @@ This repository contains comprehensive statistical tutorials and practical exerc
 
 The course assumes **no prior knowledge** of statistics or programming and builds practical data analysis skills using R alongside core statistical concepts.
 
-🔗 **Main course page**: [Oncology Statistics – Edinburgh Cancer Informatics](https://cancer-data.ecrc.ed.ac.uk/oncology-statistics/)/)
+🔗 **Main course page**: [Oncology Statistics – Edinburgh Cancer Informatics](https://edinburghcancerinformatics.org.uk/oncology-statistics/)
 
 
 ## Repository Contents

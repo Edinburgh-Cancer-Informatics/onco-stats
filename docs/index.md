@@ -3,130 +3,131 @@ layout: default
 title: Home
 ---
 
-[**Pre-Course**](#pre-course-materials) | [**Day 1**](#day-1--monday-5th-january) | [**Day 2**](#day-2--tuesday-6th-january) | [**Day 3**](#day-3--wednesday-7th-january) | [**Day 4**](#day-4--thursday-8th-january) |[**Resources**](#additional-resources) | [**Course Q&A Forum**](https://github.com/Edinburgh-Cancer-Informatics/onco-stats/discussions)
+[**Pre-Course**](#pre-course-materials) | [**Day 1**](#day-1) | [**Day 2**](#day-2) | [**Day 3**](#day-3) | [**Day 4**](#day-4) | [**Resources**](#additional-resources) | [**Course Q&A Forum**](https://github.com/Edinburgh-Cancer-Informatics/onco-stats/discussions)
 
 =======
 
 # Programme and Course Materials
 ***Statistics for Oncology - A Course for Scottish Trainees***
 
-[![Back to main course page](https://img.shields.io/badge/-->-Return%20to%20Main%20Course%20Page-blue)](https://cancer-data.ecrc.ed.ac.uk/oncology-statistics/)  
+[![Back to main course page](https://img.shields.io/badge/-->-Return%20to%20Main%20Course%20Page-blue)](https://edinburghcancerinformatics.org.uk/oncology-statistics/)  
 
-Course materials are available below, organised by day and session. Slides and recordings will be added during and after the course. Recordings only available via NHS Scotland MS Teams channel.
+Course materials are available below, organised by day and session. Each day runs from 9:30am to 4:30pm. Slides and recordings will be added during and after the course. Recordings only available via NHS Scotland MS Teams channel.
 
  
 **Please feedback so that we can improve the course:** [Discussion Board on Github](https://github.com/Edinburgh-Cancer-Informatics/onco-stats/discussions)
 
 ---
 
-**🎥 Recording:** Session Recordings will be available in the [NES ST3 Oncology Teaching - 2025 - 2026 Teams Channel](https://teams.microsoft.com/l/team/19%3AoVz3nKTOZ85PPlvicRSBaYS0orbz3bRYmGOsf6XLDzE1%40thread.tacv2/conversations?groupId=462b710e-19b3-4562-a905-fc3fa28d4efa&tenantId=10efe0bd-a030-4bca-809c-b5e6745e499a)
+**🎥 Recording:** Session Recordings will be available in the [NES ST3 Oncology Teaching Teams Channel](https://teams.microsoft.com/l/team/19%3AoVz3nKTOZ85PPlvicRSBaYS0orbz3bRYmGOsf6XLDzE1%40thread.tacv2/conversations?groupId=462b710e-19b3-4562-a905-fc3fa28d4efa&tenantId=10efe0bd-a030-4bca-809c-b5e6745e499a)
 
 ### Pre-Course Materials
 
 **📚 Reading List** – [View](https://edinburgh-cancer-informatics.github.io/onco-stats/reading) *(no prior reading expected)*  
 **📄 Course Handbook** – [Link](https://edinburgh-cancer-informatics.github.io/onco-stats-handbook/)  
-**💻 R Setup Guide** - [Installation instructions](https://argoshare.is.ed.ac.uk/healthyr_book/getting-started.html) *(for those attending optional introduction to applied analysis session on Wednesday)*
+**💻 R Setup Guide** - [Installation instructions](https://argoshare.is.ed.ac.uk/healthyr_book/getting-started.html) *(for those attending the optional R sessions on Days 1 and 3; bring your own laptop)*
 
 ---
 
-## Day 1 – Monday 5th January
+## Day 1
 
-### Introduction and Overview
-*9:30am - 10am | Arrival and Registration*  
-*10:00am - 10:30am | Introduction and course overview*
+### Registration
+*9:30–10:00am*
+
+### Welcome and Course Overview
+*10:00–10:30am | Peter Hall*  
+Course links and how the course runs.
 
 ### Types of Data
-*10:30–11:00am | Peter Hall*   
-**📊 Slides:**  [Download](./slides/types_of_data.pdf)  
+*10:30–11:30am | Peter Hall*   
+**📊 Slides:** *to follow*  
 **📖 Tutorial:** [Link](./tutorials/tutorial_descriptive_statistics.html)
 
 ### Statistical Sampling
-*11:00am–12:30pm | Giovanni Tramonti*  
-**📊 Slides:**  [Download](./slides/sampling.pdf)
+*11:45am–1:15pm | Giovanni Tramonti*  
+**📊 Slides:** *to follow*
 
 ### Principles of Statistical Inference
-*1:30–2:30pm | Giovanni Tramonti*   
-**📊 Slides:**  [Download](./slides/statistical_inference.pdf)  
+*2:00–2:30pm | Giovanni Tramonti*   
+**📊 Slides:** *to follow*  
 **📖 Handbook Section:** [Link](https://edinburgh-cancer-informatics.github.io/onco-stats-handbook/08-statistical-inference.html#the-logic-of-statistical-inference) 
 
-### Tests to Compare Groups
+### Tests to Compare Two or More Groups
 *2:30–3:30pm | Giovanni Tramonti*  
-**📊 Slides:**  [Download](./slides/tests_for_groups.pdf)
+**📊 Slides:** *to follow*
+
+### Getting Started with R (Optional)
+*3:30–4:30pm | Giovanni Tramonti, Mahéva Vallet*  
+Getting to know RStudio: its windows, creating a file and running a function. Bring your own laptop.  
+**💻 R Setup Guide:** [Installation instructions](https://argoshare.is.ed.ac.uk/healthyr_book/getting-started.html)
 
 ---
 
-## Day 2 – Tuesday 6th January  
-
-**📝Self Study:** [Revision Questions (from Day 1)](./questions/day1_revision_questions.md)  
+## Day 2
 
 ### Association and Regression
 *9:30–11:00am | Piyumanga Karunaratne*  
-**📊 Slides with Quiz:**  [Download](./slides/correlation_regression.pdf)  
-**📝 Quiz with Answers** [Link](./questions/correlation_regression_quiz.md)  
+**📊 Slides with Quiz:** *to follow*  
+**📝 Quiz with Answers:** *to follow*  
 **💻 Practice R Scripts:**  [Correlation](./scripts/Correlation.R) | [Linear Regression](./scripts/Linear_regression.R) | [Logistic_regression](./scripts/Logistic_regression.R)
 
-### Survival Analysis
-*11:30am–12:30pm | Peter Hall*  
-**📊 Slides:** [Download](./slides/survival.pdf)   
+### Survival Analysis, including Absolute vs Relative Benefit
+*11:15am–12:00pm | Peter Hall*  
+**📊 Slides:** *to follow*  
 **📖 Tutorial:** [Kaplan-Meier and Cox Regression](./tutorials/survival_analysis_tutorial.html)
 
-### Screening Tests
-*1:30–2:30pm | Piyumanga Karunaratne*  
-**📊 Slides with Quiz:** [Download](./slides/screening_tests.pdf)  
-**📝 Quiz with Answers** [Link](./questions/screening_tests_quiz.md)  
-**📖 Handbook Section:** [Link](https://edinburgh-cancer-informatics.github.io/onco-stats-handbook/08-statistical-inference.html)
+### Design and Analysis of Epidemiological Studies
+*1:00–2:00pm | Piyumanga Karunaratne*  
+**📊 Slides:** *to follow*  
+**📝 Questions and Answers:** *to follow*
 
-### Clinical Trial Design
-*3:00–4:00pm | Rob Jones*  
-**📊 Slides:** [Download](./slides/clinical_trial_design.pdf)   
+### Meta-Analysis and Systematic Reviews
+*2:00–2:45pm | Tamsin Nash*  
+**📊 Slides:** *to follow*
+
+### Design and Analysis of Clinical Trials
+*3:00–4:30pm | Rob Jones*  
+**📊 Slides:** *to follow*
 
 ---
 
-## Day 3 – Wednesday 7th January
+## Day 3
 
-### Supported Self-Study
-*9:00–10:00am*  
-**📝 Revision Questions from Day 2:** [Link](./questions/day2_revision_questions.md)  
-**💻 R Setup Guide** - [Installation instructions](https://argoshare.is.ed.ac.uk/healthyr_book/getting-started.html)  
+### Screening Tests
+*9:30–10:15am | Piyumanga Karunaratne*  
+**📊 Slides with Quiz:** *to follow*  
+**📝 Quiz with Answers:** *to follow*  
+**📖 Handbook Section:** [Link](https://edinburgh-cancer-informatics.github.io/onco-stats-handbook/08-statistical-inference.html)
 
+### Data Management for Audit and Research
+*10:15–11:00am | Mahéva Vallet*   
+**📊 Slides:** *to follow*
 
-### Epidemiological Studies
-*10:00–10:45am | Piyumanga Karunaratne*  
-**📊 Slides:** [Download](./slides/epidemiological_data.pdf)  
-**📝 Questions and Answers** [Link](./questions/epidemiological_studies_quiz.md)
-
-### Exam Question Workshop 1
-*11:00am–12:30pm | Anna Cowel*   
-**📄 Workshop Questions:** [Download](./slides/exam_workshop1_questions_removed.pdf)  
-**📄 Solutions:** [pending](https://github.com/username/oncology-stats/releases/download/v2026/day3-workshop1-solutions.pdf)
-
-### Data Management for Research
-*1:30–2:30pm | Mahéva Vallet*   
-**📊 Slides:** [Download](./slides/data_management.pdf)  
-
-### Introduction to R (Optional)
-*2:30–4:00pm | Giovanni Tramonti, Piyumanga Karunaratne, Mahéva Vallet, Peter Hall*  
-**📊 Slides:** [Download](./slides/intro_to_r.pdf)  
+### Data Analysis in R
+*11:30am–1:00pm | Giovanni Tramonti, Mahéva Vallet*  
+Bring your own laptop.  
+**📊 Slides:** *to follow*  
 **💻 Workbook:** [Link](./tutorials/intro_to_r_exercises.html)  
 **💻 Workbook with solutions:** [Link](./tutorials/intro_to_r_solutions.html)  
 **↗️Take your R learning to the next level with the KIND Network:** [Link](https://nes-dew.github.io/KIND-training/)
 
+### Exam Question Workshop 1
+*2:00–4:00pm | Anna Cowell*   
+**📄 Workshop Questions:** *to follow*  
+**📄 Solutions:** *to follow*
+
 ---
 
-## Day 4 – Thursday 8th January
-
-### Guided Self-Study
-*9:00–10:00am*  
-**📄 Revision Questions from Day 3:** [Link](./questions/day3_revision_questions.md)  
+## Day 4
 
 ### Exam Question Workshop 2
-*10:00–11:15am | Anna Cowel*   
-**📄 Workshop Questions:** [TBC](https://github.com/username/oncology-stats/releases/download/v2026/day4-workshop2.pdf)  
-**📄 Solutions:** [TBC](https://github.com/username/oncology-stats/releases/download/v2026/day4-workshop2-solutions.pdf)
+*9:30–11:00am | Anna Cowell*   
+**📄 Workshop Questions:** *to follow*  
+**📄 Solutions:** *to follow*
 
 ### Health Economics
-*11:30am–12:30pm | Peter Hall*  
-**📊 Slides:** [Download](./slides/health_economics.pdf)   
+*11:30am–12:00pm | Peter Hall*  
+**📊 Slides:** *to follow*  
 **🎥 Legacy Recordings:**   
 * [Part 1 - Healthcare Expenditure and Health (Setting the Scene)](https://media.ed.ac.uk/media/1_3du9wry4)
 * [Part 2 - Health Economics (What's it all about?)](https://media.ed.ac.uk/media/1_9oats1ss)  
@@ -135,8 +136,16 @@ Course materials are available below, organised by day and session. Slides and r
 
 Download our textbook: [Cost-effectiveness Modelling for Health Technology Assessment](https://link.springer.com/book/10.1007/978-3-319-15744-3)
 
-### Critical Appraisal & Key Trials
-*1:30–3:30pm | Stefan Symeonides* 
+### Causal Inference and Target Trial Emulation
+*12:00–12:45pm | Tamsin Nash*  
+**📊 Slides:** *to follow*
+
+### Critical Appraisal and Key Trials Terminology
+*1:30–3:30pm | Stefan Symeonides*  
+**📊 Slides:** *to follow*
+
+### Conclusion, Feedback and Recap
+*3:30–4:00pm | Peter Hall*
 
 ---
 
@@ -156,7 +165,7 @@ Individual datasets:
 
 ## GitHub Repository
 All materials are version-controlled and available at:  
-**[https://github.com/Edinburgh-Cancer-Informatics/onco-stats](https://github.com/Edinburgh-Cancer-Informatics/onco-stats))**
+**[https://github.com/Edinburgh-Cancer-Informatics/onco-stats](https://github.com/Edinburgh-Cancer-Informatics/onco-stats)**
 
 You can:
 * Download all materials at once
@@ -166,4 +175,4 @@ You can:
 
 ---
 
-*Materials will be updated during the course. *
+*Materials will be updated during the course.*
