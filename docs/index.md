@@ -114,7 +114,7 @@ Bring your own laptop.
 **📊 Slides:** *to follow*
 
 ### Exam Question Workshop 1
-*11:30am–1:30pm | Anna Cowell*   
+*11:30am–2:30pm, with a lunch break | Anna Cowell*   
 **📄 Workshop Questions:** *to follow*  
 **📄 Solutions:** *to follow*
 
