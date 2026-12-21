@@ -12,7 +12,7 @@ title: Home
 
 [![Back to main course page](https://img.shields.io/badge/-->-Return%20to%20Main%20Course%20Page-blue)](https://edinburghcancerinformatics.org.uk/oncology-statistics/)  
 
-Course materials are available below, organised by day and session. Each day runs from 9:30am to 4:30pm. Slides and recordings will be added during and after the course. Recordings only available via NHS Scotland MS Teams channel.
+Course materials are available below, organised by day and session. Days 1 and 2 run from 9:30am to 4:30pm; Days 3 and 4 run from 9:30am to 4:00pm. Slides and recordings will be added during and after the course. Recordings only available via NHS Scotland MS Teams channel.
 
  
 **Please feedback so that we can improve the course:** [Discussion Board on Github](https://github.com/Edinburgh-Cancer-Informatics/onco-stats/discussions)
@@ -25,11 +25,13 @@ Course materials are available below, organised by day and session. Each day run
 
 **📚 Reading List** – [View](https://edinburgh-cancer-informatics.github.io/onco-stats/reading) *(no prior reading expected)*  
 **📄 Course Handbook** – [Link](https://edinburgh-cancer-informatics.github.io/onco-stats-handbook/)  
-**💻 R Setup Guide** - [Installation instructions](https://argoshare.is.ed.ac.uk/healthyr_book/getting-started.html) *(for those attending the optional R sessions on Days 1 and 3; bring your own laptop)*
+**💻 R Setup Guide** - [Installation instructions](https://argoshare.is.ed.ac.uk/healthyr_book/getting-started.html) *(for those attending the R sessions on Days 1 and 2; bring your own laptop and charger)*
 
 ---
 
 ## Day 1
+
+*Monday 11 January 2027 | Room 2, Public Services Delivery Scotland, Bothwell Street, Glasgow G2 7ER*
 
 ### Registration
 *9:30–10:00am*
@@ -65,6 +67,8 @@ Getting to know RStudio: its windows, creating a file and running a function. Br
 
 ## Day 2
 
+*Tuesday 12 January 2027 | Room 2, Public Services Delivery Scotland, Bothwell Street, Glasgow G2 7ER*
+
 ### Association and Regression
 *9:30–11:00am | Piyumanga Karunaratne*  
 **📊 Slides with Quiz:** *to follow*  
@@ -85,13 +89,19 @@ Getting to know RStudio: its windows, creating a file and running a function. Br
 *2:00–2:45pm | Tamsin Nash*  
 **📊 Slides:** *to follow*
 
-### Design and Analysis of Clinical Trials
-*3:00–4:30pm | Rob Jones*  
-**📊 Slides:** *to follow*
+### Data Analysis in R
+*3:00–4:30pm | Giovanni Tramonti (lead), Peter Hall, Piyumanga Karunaratne, Tamsin Nash*  
+Bring your own laptop.  
+**📊 Slides:** *to follow*  
+**💻 Workbook:** [Link](./tutorials/intro_to_r_exercises.html)  
+**💻 Workbook with solutions:** [Link](./tutorials/intro_to_r_solutions.html)  
+**↗️Take your R learning to the next level with the KIND Network:** [Link](https://nes-dew.github.io/KIND-training/)
 
 ---
 
 ## Day 3
+
+*Wednesday 13 January 2027 | Seminar Room ED002, Level 0, Beatson West of Scotland Cancer Centre, 1053 Great Western Road, Glasgow G12 0YN*
 
 ### Screening Tests
 *9:30–10:15am | Piyumanga Karunaratne*  
@@ -103,22 +113,20 @@ Getting to know RStudio: its windows, creating a file and running a function. Br
 *10:15–11:00am | Mahéva Vallet*   
 **📊 Slides:** *to follow*
 
-### Data Analysis in R
-*11:30am–1:00pm | Giovanni Tramonti, Mahéva Vallet*  
-Bring your own laptop.  
-**📊 Slides:** *to follow*  
-**💻 Workbook:** [Link](./tutorials/intro_to_r_exercises.html)  
-**💻 Workbook with solutions:** [Link](./tutorials/intro_to_r_solutions.html)  
-**↗️Take your R learning to the next level with the KIND Network:** [Link](https://nes-dew.github.io/KIND-training/)
-
 ### Exam Question Workshop 1
-*2:00–4:00pm | Anna Cowell*   
+*11:30am–2:30pm, lunch 12:30–1:30pm | Anna Cowell*   
 **📄 Workshop Questions:** *to follow*  
 **📄 Solutions:** *to follow*
+
+### Design and Analysis of Clinical Trials
+*2:30–4:00pm | Rob Jones*  
+**📊 Slides:** *to follow*
 
 ---
 
 ## Day 4
+
+*Thursday 14 January 2027 | Room 3, Public Services Delivery Scotland, Bothwell Street, Glasgow G2 7ER*
 
 ### Exam Question Workshop 2
 *9:30–11:00am | Anna Cowell*   
