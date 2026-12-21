@@ -90,7 +90,7 @@ Getting to know RStudio: its windows, creating a file and running a function. Br
 **📊 Slides:** *to follow*
 
 ### Data Analysis in R
-*3:00–4:30pm | Giovanni Tramonti, Mahéva Vallet*  
+*3:00–4:30pm | Giovanni Tramonti (lead), Peter Hall, Piyumanga Karunaratne, Tamsin Nash*  
 Bring your own laptop.  
 **📊 Slides:** *to follow*  
 **💻 Workbook:** [Link](./tutorials/intro_to_r_exercises.html)  
@@ -114,7 +114,7 @@ Bring your own laptop.
 **📊 Slides:** *to follow*
 
 ### Exam Question Workshop 1
-*11:30am–2:30pm, with a lunch break | Anna Cowell*   
+*11:30am–2:30pm, lunch 12:30–1:30pm | Anna Cowell*   
 **📄 Workshop Questions:** *to follow*  
 **📄 Solutions:** *to follow*
 
